@@ -1,0 +1,12 @@
+[38;5;112m[Appium][0m Welcome to Appium v3.5.2
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { port: [33m4725[39m }
+[38;5;112m[Appium][0m The autodetected Appium home path: /Users/faisalrismanto/Tugas/mobile_automation
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Requiring driver at /Users/faisalrismanto/Tugas/mobile_automation/node_modules/appium-uiautomator2-driver/build/lib/index.js
+[38;5;112m[Appium][0m AndroidUiautomator2Driver has been successfully loaded in 0.530s
+[38;5;112m[Appium][0m Error: listen EADDRINUSE: address already in use 0.0.0.0:4725
+    at Server.setupListenHandle [as _listen2] (node:net:2008:16)
+    at listenInCluster (node:net:2065:12)
+    at node:net:2274:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
