@@ -34,6 +34,7 @@ export class LoginAction {
 
     async isOnLoginPage() {
         const btn = await $(loginPage.loginButton)
+        await btn.waitForExist({ timeout: 10000 })
         return btn.isExisting()
     }
 }
